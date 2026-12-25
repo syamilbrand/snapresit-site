@@ -1,0 +1,28 @@
+/* SnapResit website. One simple style for every page. */
+:root { --ink: #1a2433; --soft: #5a6678; --line: #e3e7ee; --blue: #1f3a5f; --bg: #ffffff; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+       color: var(--ink); background: var(--bg); }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; justify-content: space-between; align-items: center; padding-top: 20px;
+         padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+header a.brand { font-weight: 700; font-size: 20px; color: var(--blue); text-decoration: none;
+                 display: inline-flex; align-items: center; gap: 8px; }
+nav a { margin-left: 16px; color: var(--soft); text-decoration: none; font-size: 15px; }
+nav a:hover, footer a:hover { color: var(--blue); text-decoration: underline; }
+main { padding-top: 24px; padding-bottom: 48px; }
+h1 { font-size: 32px; line-height: 1.25; margin: 16px 0; color: var(--blue); }
+h2 { font-size: 22px; margin-top: 36px; color: var(--blue); }
+h3 { font-size: 18px; margin-top: 24px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+th { color: var(--soft); font-weight: 600; }
+.draft { background: #fff4d6; border: 1px solid #f0d58a; padding: 10px 14px; border-radius: 6px;
+         font-size: 15px; }
+.box { border: 1px solid var(--line); border-radius: 8px; padding: 4px 18px; margin: 20px 0; }
+mark { background: #ffe58f; padding: 0 3px; }
+.small { color: var(--soft); font-size: 14px; }
+footer { border-top: 1px solid var(--line); padding-top: 16px; padding-bottom: 32px;
+         color: var(--soft); font-size: 14px; }
+footer a { color: var(--soft); margin-right: 14px; }
+header a.brand img { display: block; }
